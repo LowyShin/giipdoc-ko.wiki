@@ -3,7 +3,7 @@ Service Page : http://giip.littleworld.net
 * [[Home]]
 * [[giip개요]]
 * [[giip 아키텍쳐]]
-* [[서비스 기능]]
+* [[giip 기능]]
 * [[빠른 시작]]
 * [[KVS]] 
 * [[API]]
