@@ -8,7 +8,7 @@ KVS API를 이용하여 KVS를 저장한 뒤에 Trigger Management로 임계치�
 2. API호출 URL작성
  * 호출 형식
  * `http://secure.littleworld.net/api/attrib/get?jsoncallback=?`
- * [GetKVS API 상세 사양](getKVStoJSON)
+ * [GetKVS API 상세 사양](https://github.com/LowyShin/giip/wiki/getKVStoJSON)
 3. JSON HTML작성
  * 아래 URL에서 소스 파일 다운로드
  * https://github.com/LowyShin/giip/blob/gh-pages/CustomUI/giipKVSGet.html
