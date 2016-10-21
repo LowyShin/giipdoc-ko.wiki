@@ -7,7 +7,7 @@ KVS로 지정된 JSON데이터의 특정 값을 비교하여 일정 수준을 �
 
 * [Logical Server] 클릭
 * [Logical Server] 리스트에서 라벨을 클릭
-* [Logical Server] 상세 정보에서 중간 쯤에 [Trigger Management] 버튼을 클릭
+* [Logical Server] 상세 정보에서 중간 쯤에 [[Trigger Management]] 버튼을 클릭
 * 아래와 같은 트리거 관리 페이지로 이동함
 
 ![alt text][Trigger Management]
