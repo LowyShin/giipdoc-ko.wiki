@@ -14,7 +14,7 @@ API를 사용하기 위해서는 Logical Server를 Service Group에 추가를 �
 * [[KVS 입력 API]]
   * 시스템의 각종 정보를 KVS API를 통해서 입력을 하면 해당 값들의 조건에 따라 추가 액션 또는 알람을 받을 수 있습니다. 
   * 샘플 스크립트 : https://github.com/LowyShin/giip/tree/gh-pages/giipscripts
-* [[getKVStoJSON]]
+* [getKVStoJSON](API - JSON to HTML KVS(ko))
   * KVS에 넣은 값을 JSON형태로 받을 수 있습니다. 
   * 받은 정보를 바탕으로 HTML또는 Morris Graph등의 JSON을 지원하는 그래프 툴을 이용하여 그래프를 그릴 수도 있습니다.
 
