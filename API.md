@@ -1,0 +1,34 @@
+## giip API
+
+giip는 API를 활용하여 시스템의 각종 정보를 취득하거나 시스템에 명령을 보낼 수 있습니다. 
+API를 사용하기 위해서는 Logical Server를 Service Group에 추가를 해야하고, Service Group에 Secret Key를 만들어야 합니다. 
+
+[[매뉴얼 - Logical Server에 Service Group 추가]]
+[[매뉴얼 - Secret Key 추가]]
+
+## 기본 시스템 정보 취득 API
+* [[getServerList]]
+* [[SysInfoUpdate]]
+
+## KVS(Key Value Store) 관련 API
+* [[KVS 입력 API]]
+  * 시스템의 각종 정보를 KVS API를 통해서 입력을 하면 해당 값들의 조건에 따라 추가 액션 또는 알람을 받을 수 있습니다. 
+  * 샘플 스크립트 : https://github.com/LowyShin/giip/tree/gh-pages/giipscripts
+* [[getKVStoJSON]]
+  * KVS에 넣은 값을 JSON형태로 받을 수 있습니다. 
+  * 받은 정보를 바탕으로 HTML또는 Morris Graph등의 JSON을 지원하는 그래프 툴을 이용하여 그래프를 그릴 수도 있습니다.
+
+## JSON to Graph
+* giip KVS API를 활용하면 일반적인 JSON 포맷의 다양한 그래프(morris, jplot, etc)툴을 활용하여 표현할 수 있습니다.
+![alt text][giip-SS-morrisGraph]
+
+## JSON to Table
+* giip KVS API를 활용하면 HTML테이블로 표현할 수 있어 자신만의 대시보드등을 만들 수 있습니다.
+![alt text][giip-SS-JSONTable]
+
+## Messaging API
+* 1607 Lowy, KVS API로 이동해서 더이상 Messaging API는 사용하지 않습니다.
+* 그동안 설정된 것은 사용 가능하나 곧 기능은 사라질 예정입니다.
+
+[giip-SS-morrisGraph]: /LowyShin/giip/blob/gh-pages/images/ss/giip-SS-morrisGraph.png "giip morris graph"
+[giip-SS-JSONTable]: /LowyShin/giip/blob/gh-pages/images/ss/giip-SS-JSONTable.png "giip JSON table"
