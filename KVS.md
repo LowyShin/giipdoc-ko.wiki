@@ -3,7 +3,7 @@
 KVS(Key Value Store)라는 것을 이용하여 RESTful API를 경유하여 어떠한 데이터도 저장이 가능합니다. 
 시스템 정보에서 앱개발시의 로그 정보까지 모두 쉽게 저장하세요.
 
-* [KVS put API Spec](KVS put API)
+* [KVS put API Spec](KVS 입력 API)
 
 KVS에 저장된 데이터는 Logical Server 상세 정보의 [[Trigger management]] 페이지에서 보실 수 있습니다.
 
