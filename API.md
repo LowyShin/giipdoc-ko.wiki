@@ -3,8 +3,8 @@
 giip는 API를 활용하여 시스템의 각종 정보를 취득하거나 시스템에 명령을 보낼 수 있습니다. 
 API를 사용하기 위해서는 Logical Server를 Service Group에 추가를 해야하고, Service Group에 Secret Key를 만들어야 합니다. 
 
-[[매뉴얼 - Logical Server에 Service Group 추가]]
-[[매뉴얼 - Secret Key 추가]]
+* [[매뉴얼 - Logical Server에 Service Group 추가]]
+* [[매뉴얼 - Secret Key 추가]]
 
 ## 기본 시스템 정보 취득 API
 * [[getServerList]]
