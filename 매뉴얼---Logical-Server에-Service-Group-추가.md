@@ -2,9 +2,11 @@
 
 * 전제 사항
   * Logical Server 추가 완료
-    * Logical Server가 추가가 안된 경우 먼저 추가해주세요. [[매뉴얼 - Logical Server 추가]]
+    * Logical Server가 추가가 안된 경우 먼저 추가해주세요. 
+    * [[매뉴얼 - Logical Server 추가]]
   * Service Group 추가 완료
-    * Service Group이 추가가 안된 경우 먼저 추가해주세요. [[매뉴얼 - Service Group 추가]]
+    * Service Group이 추가가 안된 경우 먼저 추가해주세요. 
+    * [[매뉴얼 - Service Group 추가]]
 
 ## 작업 순서
 
