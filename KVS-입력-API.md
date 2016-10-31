@@ -22,13 +22,20 @@
 
 * 예제 (Shell Script)
 ```shell
-sk="fkewjfkelwjkfjwel"
-type="lssn"
-key="55"
-factor="NetworkTraffic"
-value="[{\"NIC Name\":\"eth0\",\"Out bound\":30000},{\"NIC Name\":\"eth1\",\"Out bound\":10000}]"
-qs="sk=$sk&type=$type&key=$lssn&factor=$factor&value=$valueJSON"
-wget "http://giip.littleworld.net/API/kvs/put?$qs"
+# User Variables ===============================================
+factor="KVM"
+Attrib="List"
+DataCnt=`virsh list --all | grep [0-9] | wc -l`
+valueJSON=`virsh list --all | grep [0-9] | awk '{print ",{\"ID\":\""$1"\", \"Name\":\""$2"\", \"State\":\""$3" "$4"\"}"}'`
+valueJSON=`echo "{\"$factor-$Attrib\":$DataCnt,\"DATA\":[ $valueJSON ]}" | sed -e "s/\[ ,/\[ /g"`
+#echo -e $valueJSON
+
+# Send to KVSAPI Server =========================================
+qs="sk=$sk&type=lssn&key=$lssn&factor=$factor-$Attrib&value=$valueJSON"
+lwAPIURL="https://secure.littleworld.net/API/kvs/kvsput.asp"
+if [ $DataCnt > 0 ]; then
+	curl -k -w '\n' "$lwAPIURL" --data "$qs" -XPOST
+fi
 ```
 
 * 예제 (PHP)
