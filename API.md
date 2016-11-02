@@ -7,8 +7,9 @@ API를 사용하기 위해서는 Logical Server를 Service Group에 추가를 �
 * [[매뉴얼 - Secret Key 추가]]
 
 ## 기본 시스템 정보 취득 API
-* [[getServerList]]
-* [[SysInfoUpdate]]
+* [[getServerList]] : 보유 서버 리스트 출력
+* [[SysInfoUpdate]] : 시스템 상세 정보 업데이트
+* [[Enforce Queue]] : Queue 강제 실행
 
 ## KVS(Key Value Store) 관련 API
 * [[KVS 입력 API]]
