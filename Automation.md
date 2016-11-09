@@ -1,3 +1,11 @@
+## CQE(Script Queue Engine)
+
+CQE를 사용하면 다양한 자동화를 할 수 있습니다. 
+
+[CustomVariables 활용]
+
+
+
 Have you been making backups to servers or placing scripts in servers and registering them to Cron to manage the servers?
 
 How about managing all the scripts centrally and sending them to the server only when needed?
