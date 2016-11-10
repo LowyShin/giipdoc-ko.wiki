@@ -14,5 +14,8 @@ Service Page : http://giip.littleworld.net
 * [[Linux용 giip Agent등록]]
 * [문의](https://github.com/LowyShin/giip/wiki/Contact-Us)
 * [[파트너모집]]
-* [[버전기록]]
+* [[FAQ]]
 * [[Other Languages]]
+
+
+* [[버전기록]]
