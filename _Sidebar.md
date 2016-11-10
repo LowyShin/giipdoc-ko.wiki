@@ -12,10 +12,11 @@ Service Page : http://giip.littleworld.net
 * [[경쟁서비스]]
 * [[인프라 운영팁]]
 * [[Linux용 giip Agent등록]]
-* [문의](https://github.com/LowyShin/giip/wiki/Contact-Us)
+* [[부가서비스]]
 * [[파트너모집]]
 * [[FAQ]]
 * [[Other Languages]]
 
 
+* [문의](https://github.com/LowyShin/giip/wiki/Contact-Us)
 * [[버전기록]]
