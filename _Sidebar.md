@@ -7,7 +7,7 @@ Service Page : http://giip.littleworld.net
 * [[빠른 시작]]
 * [[KVS]] 
 * [[API]]
-* [[CQE]]
+* [CQE API](CQE)
 * [[MQE]]
 * [[경쟁서비스]]
 * [[인프라 운영팁]]
