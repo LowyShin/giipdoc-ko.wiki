@@ -49,4 +49,4 @@ jsoncallback({
 ```
 
 * Queue List를 Select 태그에 넣는 샘플
-`https://github.com/LowyShin/giip/blob/gh-pages/CustomUI/giip_Client_Select.html`
+  * https://github.com/LowyShin/giip/blob/gh-pages/CustomUI/giip_Client_Select.html
