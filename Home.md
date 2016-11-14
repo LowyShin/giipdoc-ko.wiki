@@ -32,4 +32,11 @@ giip를 사용하면 기존 운영 인력으로 더욱 많은 인프라를 운�
 ![giip-pp-Competition](https://github.com/LowyShin/giip/blob/gh-pages/images/PP/giip-PP-Cempetition02.png)
 
 
+## Community
+
+네이버 카페가 개설되었습니다. 한국어 정보 공유를 원하시는 커뮤니티가 있다면 연락을 주시면 등록해 드리겠습니다. ^^
+
+* http://cafe.naver.com/giip
+
+
 [giip-concept-AISE]: https://github.com/LowyShin/giip/blob/gh-pages/images/PP/giip-PP-Intro-AISE02.png "giip-concept-AISE"
