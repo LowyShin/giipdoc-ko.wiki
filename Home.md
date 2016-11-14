@@ -11,6 +11,8 @@ giip는 "인간의 모든 액션을 자동화 한다"는 취지로 인프라를 
 
 그동안 시스템 관리툴을 구입하기 어려웠던 분들은 사용해 보시기 바랍니다. 
 
+![alt text][giip-concept-AISE]
+
 ## [[giip 기능]]
 
 giip는 다양한 기능을 가지고 있습니다. 
@@ -20,3 +22,14 @@ giip는 다양한 기능을 가지고 있습니다.
 
 giip API를 이용하여 자신만의 관리툴을 만들 수 있습니다. 
 직접 따라해 보세요!
+
+## Why giip?
+
+giip를 사용하면 기존 운영 인력으로 더욱 많은 인프라를 운영 관리할 수 있으며, 
+추가 솔루션 구매없이 다양한 솔루션들의 기능들을 활용할 수 있습니다. 
+아무리 독특한 운영 환경 및 제어 범위라도 giip의 스크립터들이 지원을 해드리고 있습니다. 
+
+![giip-pp-Competition](https://github.com/LowyShin/giip/blob/gh-pages/images/PP/giip-PP-Cempetition02.png)
+
+
+[giip-concept-AISE]: https://github.com/LowyShin/giip/blob/gh-pages/images/PP/giip-PP-Intro-AISE02.png "giip-concept-AISE"
