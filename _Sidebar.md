@@ -19,4 +19,4 @@ Service Page : http://giip.littleworld.net
 
 
 * [문의](https://github.com/LowyShin/giip/wiki/Contact-Us)
-* [[버전기록]]
+* [버전기록](https://github.com/LowyShin/giip/wiki/Version-History)
