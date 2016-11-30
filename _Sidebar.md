@@ -7,8 +7,8 @@ Service Page : http://giip.littleworld.net
 * [[빠른 시작]]
 * [[KVS]] 
 * [[API]]
-* [CQE(Command Queue Engine](CQE)
-* [[MQE]]
+* [CQE(Command Queue Engine)](CQE)
+* [MQE(Message Queue Engine)](MQE)
 * [[경쟁서비스]]
 * [[인프라 운영팁]]
 * [[Linux용 giip Agent등록]]
