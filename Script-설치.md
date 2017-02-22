@@ -182,9 +182,19 @@ Script Detail에 스크립트의 용도를 기술합니다. Script Source 부분
 	</job>
 
 
-Insert record를 클릭합니다.
 
 ![Script-Script](https://github.com/LowyShin/giip-ko/blob/gh-pages/images/giip-ko-manual-05Script-Script06.png)
+
+
+Insert record를 클릭합니다.
+
+이제 Script List에 등록 되었습니다.
+
+
+***
+
+
+작성된 스크립트는 아직 작동하지 않습니다. 작성된 스크립트가 실행되려면 Queue에 스크립트가 등록되어야 실행이 가능합니다.
 
 
 
