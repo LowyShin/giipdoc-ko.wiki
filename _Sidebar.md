@@ -9,6 +9,7 @@ Service Page : http://giip.littleworld.net
 * [[giip 설치]]
 * [[giip Agent설치]]
 * [[세부 메뉴]]
+* [[Script 설치]]
 * [[KVS]] 
 * [[API]]
 * [CQE(Command Queue Engine)](CQE)
