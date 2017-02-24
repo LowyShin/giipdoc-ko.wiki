@@ -17,7 +17,7 @@
     * lssn은 Logical Server의 일련번호를 뜻합니다.(logical server상세 페이지에서 확인할 수 있습니다.)
  * factor varchar(32)
    * 체크하고자 하는 이름을 넣습니다. 테이블로 따지면 테이블명에 뜻하는 값을 넣으면 됩니다.
- * value nvarchar(4000)
+ * value nvarchar(512)
    * 자유롭게 JSON타입으로 입력합니다. JSON포맷이 다르면 입력이 되어도 출력되지 않으니 주의하시기 바랍니다.
 
 * 예제 (Shell Script)
