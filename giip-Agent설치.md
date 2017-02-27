@@ -132,8 +132,11 @@ Crontab 등록 방법은 우선 사용하는 Linux O/S에 crontab 이 설치가 
 
 
 **(샘플)**
+
 	“Crontab -e
+
 	* * * * * sh /root/giipAgent.sh
+
 	CTRL:wq!”
 
 
