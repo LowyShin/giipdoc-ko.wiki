@@ -112,7 +112,91 @@ giip Agent의 설치가 완료 되었습니다.
 ## 2. Linux System 설정
 
 
+Linux System Agent 등록 역시 처음은 Windows와 동일하게 스크립트를 Download 받거나 스크립트 문구를 복사하여 붙여 놓으면 됩니다. 
+다시 한번 설명 하겠습니다. 다음은 giip에서 스크립트 문구를 펼친 화면입니다.
+
+![agent-linux](https://github.com/LowyShin/giip-ko/blob/gh-pages/images/giip-ko-manual-03agent-linux01.png)
 
 
+
+위의 스크립트 문구를 복사 후 Linux의 vi 편집기를 열어 붙여 놓은 후 저장 합니다. 저장 위치는 관리자가 알 수 있도록 별도의 폴더를 만들어 저장시킨다. 저장 할 때의 확장자는 .sh로 합니다 
+아래그림은 linux의 root 아래 giipAgent.sh로 만들어 놓은 그림입니다.
+
+![agent-linux](https://github.com/LowyShin/giip-ko/blob/gh-pages/images/giip-ko-manual-03agent-linux02.png)
+
+
+
+Linux의 경우 Windows와 같이 복잡하지 않고 위 그림처럼 Agent를 생성 하였다면, Crontab에 등록하여 사용 하면 됩니다.
+ 
+Crontab 등록 방법은 우선 사용하는 Linux O/S에 crontab 이 설치가 되어 있어야 하며 명령어는 “crontab –e” 명령어로 넣으면 됩니다.
+
+
+**(샘플)**
+	“Crontab -e
+	* * * * * sh /root/giipAgent.sh
+	CTRL:wq!”
+
+
+다음 그림은 실제 crontab에 등록된 화면입니다.
+
+![agent-linux](https://github.com/LowyShin/giip-ko/blob/gh-pages/images/giip-ko-manual-03agent-linux03.png)
+
+
+
+Crontab 등록 저장 후 확인 방법은 위 그림에서와 같이 crontab  -l 로 확인이 됩니다.
+
+Agent 등록 시 주의하여야 할 사항은 windows의 경우 Password 변경 시 스케줄러에서도 같이 변경을 해줘야 됩니다. 주기적으로 Password변경이 있을 경우 Agent를 위한 별도의 Password를 지정해 주거나 지정이 어려울 경우 스케줄러에서도 같이 Password를 변경 해 주어야 합니다.
+
+위와 같이 Agent 설정이 끝이 나면 giip의 LOGICAL SERVER로 돌아가서 등록된 서버들의 값을 제대로 갖고 오는지를 확인합니다.
+
+![agent-linux](https://github.com/LowyShin/giip-ko/blob/gh-pages/images/giip-ko-manual-03agent-linux04.png)
+
+
+
+
+***
+
+
+
+## 3. Secret Key 변경
+
+
+상황에 따라 Secret Key를 변경해야 할 경우 서비스되고 있는 시스템의 Secret Key를 함께 변경해야 합니다. 시스템의 Secret Key를 변경하는 방법은 Logical Server 에서 해당 서비스 그룹의 Secret key를 변경한 다음 변경된 Secret Key를 복사한 뒤 서버에 설치된 Agent Scripts를 열어 변경된 복사하면 됩니다.
+
+다음은 Secret Key를 변경하는 화면입니다.
+ 
+![agent-Secretkey_Renew](https://github.com/LowyShin/giip-ko/blob/gh-pages/images/giip-ko-manual-03agent-Secretkey_Renew01.png)
+
+
+상단의 서비스 그룹을 선택한 후 Secret Key 아이콘을 선택합니다.
+
+![agent-Secretkey_Renew](https://github.com/LowyShin/giip-ko/blob/gh-pages/images/giip-ko-manual-03agent-Secretkey_Renew02.png)
+
+
+오른쪽 빨간 박스 안의 Renew SecretKey 버튼을 선택하면 위와 같이 새로운 Secret Key 생성됩니다. 생성된 Secret Key를 복사합니다.
+
+이제 서버에 설치된 Secret Key를 변경합니다.
+
+다음은 Windows Server에 설치된 Agent의 스크립트입니다.
+
+![agent-Secretkey_Renew](https://github.com/LowyShin/giip-ko/blob/gh-pages/images/giip-ko-manual-03agent-Secretkey_Renew03.png)
+
+
+Agent Scripts 상단에서 위화면과 같이  반전표시된 코드 부분을 찾습니다.
+빨간 밑줄 부분이 Secret Key 입니다. 화면과 같이 변경한 Secret Key 넣고 저장하면 Secret Key 변경이 완료됩니다.
+
+
+다음은 Linux에 설치된 Agent의 스크립트입니다.
+
+![agent-Secretkey_Renew](https://github.com/LowyShin/giip-ko/blob/gh-pages/images/giip-ko-manual-03agent-Secretkey_Renew04.png)
+
+
+Agent Scripts 상단에서 위화면의 붉은색 밑줄 코드 부분을 찾습니다.
+빨간 밑줄 부분이 Secret Key 입니다. 화면과 같이 변경한 Secret Key 넣고 저장하면 Secret Key 변경이 완료됩니다.
+
+
+
+
+***
 
 
