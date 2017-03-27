@@ -7,7 +7,7 @@ Service Page : http://giip.littleworld.net
 * [[빠른 시작]]
 * [[메뉴설명]]
 * [[giip 설치]]
-* [[giip Agent 설치]]
+* [[giip Agent설치]]
 * [[Secret Key 변경]]
 * [[세부 메뉴]]
 * [[Script 설치]]
