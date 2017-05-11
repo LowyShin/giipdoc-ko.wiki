@@ -15,6 +15,8 @@ Service Page : http://giip.littleworld.net
 * [[Automation 기능]]
 * [[Trigger 관리]]
 * [[Script 설치]]
+* [[Group CQE]]
+* [[KVS Viewer]]
 * [[KVS]] 
 * [[API]]
 * [CQE(Command Queue Engine)](CQE)
