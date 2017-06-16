@@ -10,7 +10,8 @@ KVS에 저장된 데이터는 Logical Server 상세 정보의 [[Trigger manageme
 
 ### Examples
 * Shell Script
- * [특정 프로세스 체크 저장](https://github.com/LowyShin/giip/blob/gh-pages/giipscripts/sh/kvsPutProcChk.sh)
+ * [Powershell 로 기본 정보를 KVS로 저장(한글)](KVS_PowerShell_Sysinfo_Put)
+ * [특정 프로세스 체크 저장(영어)](https://github.com/LowyShin/giip/blob/gh-pages/giipscripts/sh/kvsPutProcChk.sh)
  * [디스크 사용량 저장](https://github.com/LowyShin/giip/blob/gh-pages/giipscripts/sh/kvsPutDiskUsageLinux.sh)
  * [Netstat의 커넥션 타입별 통계 저장](https://github.com/LowyShin/giip/blob/gh-pages/giipscripts/sh/kvsPutNetstatConnCnt.sh)
  * [ps -ef 커맨드로 lsyncd 프로세스 체크](https://github.com/LowyShin/giip/blob/gh-pages/giipscripts/sh/kvsPutProcChk_lsyncd.sh)
