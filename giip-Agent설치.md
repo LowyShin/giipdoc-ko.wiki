@@ -1,7 +1,9 @@
 giip를 사용하기 위해서는 시스템에 Agent를 설치하여야 합니다.
 이 가이드는 OS별 Agent 설치 및 설정을 안내합니다.
 
-* [윈도우즈용 AHK 에이전트 설치 방법](giipAgent_for_AHK)
+* [Windows용 AHK Agent 설치 방법](giipAgent_for_AHK)
+* [대량 서버 등록을 위한 Linux용 giipAgent 다운로드 API](giipAgent_Download_Linux)
+* [대량 서버 등록을 위한 Windows용 giipAgent 다운로드 API](giipAgent_Download_Windows)
 
 ## 1. Windows 시스템 등록
 
