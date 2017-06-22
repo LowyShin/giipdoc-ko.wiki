@@ -3,7 +3,7 @@ Linux는 wget등을 활용하여 다운로드를 진행하면 됩니다.
 커맨드는 다음과 같습니다. 
 
 ```shell
-wget http://giip.littleworld.net/api/agent/getbylabel?op=giipAgentlinux&sk=<SecretKey>&lb=<LabelName> -O giipAgent.sh
+wget "http://giip.littleworld.net/api/agent/getbylabel?op=giipAgentlinux&sk=<SecretKey>&lb=<LabelName>" -O giipAgent.sh
 ```
 
 * <SecretKey> : Service Group 메뉴에서 생성된 Secret Key 를 입력합니다.
