@@ -23,11 +23,11 @@ Service Page : http://giip.littleworld.net
 * [MQE(Message Queue Engine)](MQE)
 * [[경쟁서비스]]
 * [[인프라 운영팁]]
-* [[Linux용 giip Agent등록]]
 * [[부가서비스]]
 * [[클라우드 가격표]]
 * [[파트너모집]]
 * [[FAQ]]
+* [네이버 giip 카페](http://cafe.naver.com/giip)
 * [[Other Languages]]
 
 
