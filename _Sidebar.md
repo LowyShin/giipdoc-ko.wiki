@@ -1,7 +1,7 @@
 Service Page : http://giip.littleworld.net
 
 * [[Home]]
-* [[giip개요]]
+     * [[giip개요]]
 * [[giip 아키텍쳐]]
 * [[giip 기능]]
 * [[빠른 시작]]
