@@ -6,7 +6,7 @@ Service Page : http://giip.littleworld.net
 * [[giip 기능]]
 * [[빠른 시작]]
 * [[메뉴설명]]
-* [[giip 설치]]
+* [[giip에 서버 등록]]
 * [[giip Agent설치]]
 * [[Secret Key 변경]]
 * [[세부 메뉴]]
