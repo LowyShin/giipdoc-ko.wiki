@@ -1,14 +1,15 @@
 Service Page : http://giip.littleworld.net
 
 * [[Home]]
-     * [[giip개요]]
-* [[giip 아키텍쳐]]
-* [[giip 기능]]
-* [[빠른 시작]]
-* [[메뉴설명]]
-* [[giip에 서버 등록]]
-* [[giip Agent설치]]
-* [[Secret Key 변경]]
+* [[giip개요]]
+    * [[giip 아키텍쳐]]
+    * [[giip 기능]]
+* 시작하기
+    * [[빠른 시작]]
+    * [[메뉴설명]]
+    * [[giip에 서버 등록]]
+    * [[giip Agent설치]]
+    * [[Secret Key 변경]]
 * [[세부 메뉴]]
 * [[Domain 관리]]
 * [[User 관리]]
