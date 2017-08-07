@@ -11,14 +11,14 @@ giip에서 Powershell 을 사용하면 다음과 같은 메시지가 뜨는 경�
 
 Dos Prompt라면 아래 명령을 실행하세요.
 
-```dos  powershell -Command "Set-ExecutionPolicy -Scope CurrentUser RemoteSigned -Force" ```
+``` powershell -Command "Set-ExecutionPolicy -Scope CurrentUser RemoteSigned -Force" ```
 
 powershell prompt라면 아래 명령을 실행하세요. 
 
-```powershell Set-ExecutionPolicy -Scope CurrentUser RemoteSigned -Force ```
+``` Set-ExecutionPolicy -Scope CurrentUser RemoteSigned -Force ```
 
 정상적으로 권한이 풀렸는지 확인은 아래 명령을 실행하세요. 
 
-```powershell Get-ExecutionPolicy ```
+``` Get-ExecutionPolicy ```
 
 RemoteSigned 라고 표시되면 정상입니다.
