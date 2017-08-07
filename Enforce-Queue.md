@@ -6,7 +6,7 @@ Queue에 올려놓고 조건이 맞으면 실행시키고 싶은 Job이 있을 �
 
 이런 경우 아래 API를 호출하면 Enforce Job버튼을 누른 것과 동일한 기능을 수행합니다. 
 
-Job번호인 mslsn값은 giip홈페이지에서 찾을 수 있습니다. 
+Queue에 올라가 있는 Job번호인 mslsn값은 giip홈페이지에서 찾을 수 있습니다. 
 
 
 ### Specification
