@@ -106,7 +106,24 @@ Logical Server의 Usage또는 Hostname을 클릭하여 상세 화면으로 이�
 ![agent-trigger](https://github.com/LowyShin/giip-ko/blob/gh-pages/images/giip-ko-manual-03agent-trigger05.png)
 
 
+"확인"버튼을 누르고 작업스케줄러 화면에서 우측 작업부분의 "실행 중인 모든 작업 표시"를 클릭하여 로그를 활성화합니다.
+
+![03agent-Log01](https://github.com/LowyShin/giip-ko/blob/gh-pages/images/giip-ko-manual-03agent-Log01.png)
+
+
+활성화되면 하단 그림에서와 같이 빨간 박스안의 탭이 "기록(사용 안 함)"에서 "기록" 으로 바뀝니다.
+
+![03agent-Log02](https://github.com/LowyShin/giip-ko/blob/gh-pages/images/giip-ko-manual-03agent-Log02.png)
+
+
 giip Agent의 설치가 완료 되었습니다.
+
+
+## 에이전트 설치 확인
+
+에이전트파일이 설치된 폴더에 아래와 같이 "giipQueAgent.log"이 생성되면 정상적으로 에이전트가 작동하는 것을 확인할 수 있습니다.
+
+![AgentCheck](https://github.com/LowyShin/giip-ko/blob/gh-pages/images/giip-ko-manual-03agent-AgentCheck01.png)
 
 
 
