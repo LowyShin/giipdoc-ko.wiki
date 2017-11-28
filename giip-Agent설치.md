@@ -8,6 +8,7 @@ giip를 사용하기 위해서는 시스템에 Agent를 설치하여야 합니�
 ## 1. Windows 시스템 등록
 
 ### Windows 시스템 Agent등록 동영상
+이미지를 클릭하면 설치동영상으로 링크됩니다.
 [![윈도우서버 에이전트등록](https://github.com/LowyShin/giip-ko/blob/gh-pages/images/giip-ko-install-AgentInstall-Windows-Videocover.png)](https://youtu.be/lMo3gV6xlh8 "윈도우서버 에이전트등록")
 
 giip의 기본 설정이 끝났다면 이제 System에 Agent를 등록 할 차례입니다.
@@ -135,6 +136,9 @@ giip Agent의 설치가 완료 되었습니다.
 
 ## 2. Linux System 설정
 
+### Linux 시스템 Agent등록 동영상
+이미지를 클릭하면 설치동영상으로 링크됩니다.
+[![리눅스서버 에이전트등록](https://github.com/LowyShin/giip-ko/blob/gh-pages/images/giip-ko-install-AgentInstall-Linux-Videocover.png)](https://youtu.be/2F2yaTSV04A "리눅스서버 에이전트등록")
 
 Linux System Agent 등록 역시 처음은 Windows와 동일하게 스크립트를 Download 받거나 스크립트 문구를 복사하여 붙여 놓으면 됩니다. 
 다시 한번 설명 하겠습니다. 다음은 giip에서 스크립트 문구를 펼친 화면입니다.
