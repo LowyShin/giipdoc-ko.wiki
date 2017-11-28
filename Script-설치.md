@@ -1,5 +1,9 @@
 ## Script 설치
 
+### Script설치 동영상(System Information Script, wsf파일)
+이미지를 클릭하면 설치동영상으로 링크됩니다.
+[![스크립트 등록](https://github.com/LowyShin/giip-ko/blob/gh-pages/images/giip-ko-SysInfoScript-wsf-Videocover.png)](https://youtu.be/msHuldQ4IcM "스크립트 등록")
+
 이 가이드는 giip에 script의 설치 및 설정을 안내합니다.
 
 
