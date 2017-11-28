@@ -7,7 +7,7 @@
 On-Premise형 설치에 대해서는 직접 문의 주시기 바랍니다. 
 * [문의하기](https://github.com/LowyShin/giip/wiki/Contact-Us)
 
-## 등록 동영상
+### 등록 동영상
 [![giip등록](https://github.com/LowyShin/giip-ko/blob/gh-pages/images/giip-ko-install-Web-Videocover.png)](https://youtu.be/oILjyV1h4OE "giip등록")
 
 ## 프로그램 접속
