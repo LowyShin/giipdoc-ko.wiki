@@ -7,6 +7,9 @@ giip를 사용하기 위해서는 시스템에 Agent를 설치하여야 합니�
 
 ## 1. Windows 시스템 등록
 
+### Windows 시스템 Agent등록 동영상
+[![윈도우서버 에이전트등록](https://github.com/LowyShin/giip-ko/blob/gh-pages/images/giip-ko-install-AgentInstall-Windows-Videocover.png)](https://youtu.be/lMo3gV6xlh8 "윈도우서버 에이전트등록")
+
 giip의 기본 설정이 끝났다면 이제 System에 Agent를 등록 할 차례입니다.
 giip 설치에서 설명한 바와 같이 등록한 서버에서 스크립트를 Download를 받게 되면 Windows의 Download 폴더에 저장되거나 사용자가 폴더 위치를 정할 수 있게 됩니다.
 브라우저 특성상 download가 안될 경우 위 설명과 같이 스크립트를 펼쳐 복사한 문구를 “메모장”을 열어 저장 합니다.
