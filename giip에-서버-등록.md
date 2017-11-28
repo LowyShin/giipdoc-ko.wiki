@@ -7,6 +7,9 @@
 On-Premise형 설치에 대해서는 직접 문의 주시기 바랍니다. 
 * [문의하기](https://github.com/LowyShin/giip/wiki/Contact-Us)
 
+## 등록 동영상
+[![giip등록](https://github.com/LowyShin/giip-ko/blob/gh-pages/images/giip-ko-install-Web-Videocover.png)](https://youtu.be/oILjyV1h4OE "giip등록")
+
 ## 프로그램 접속
 
 Internet Explorer 의 URL 에 접속할 IP 및 도메인을 쳐서 첫 페이지로 들어가게 됩니다.
