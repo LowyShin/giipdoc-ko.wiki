@@ -1,8 +1,11 @@
-## 리눅스 서버의 전체적인 사양에 대한 정보를 파악하기 위해서 사용하는 스크립트입니다. 
+## 리눅스 서버의 사양에 대한 정보를 파악
 
-스크립트 링크
+###스크립트 링크
 * https://github.com/LowyShin/giip/blob/gh-pages/giipscripts/sh/getSysInfo_Cent7.sh
 * https://github.com/LowyShin/giip/blob/gh-pages/giipscripts/sh/getSystemInfoLinux.sh
+
+###설명
+* giip서버에 등록되어진 서버에 대한 정보(hostname, cpu, OSver, 
 
 ![powershell err msg](https://github.com/LowyShin/giip/blob/gh-pages/images/ss/clientmsg/snmdc002errmsg.png)
 
