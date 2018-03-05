@@ -3,7 +3,6 @@
 스크립트 링크
 
 https://github.com/LowyShin/giip/blob/gh-pages/giipscripts/sh/getSysInfo_Cent7.sh
-
 https://github.com/LowyShin/giip/blob/gh-pages/giipscripts/sh/getSystemInfoLinux.sh
 
 ![powershell err msg](https://github.com/LowyShin/giip/blob/gh-pages/images/ss/clientmsg/snmdc002errmsg.png)
