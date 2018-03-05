@@ -1,7 +1,6 @@
 리눅스 서버의 전체적인 사양에 대한 정보를 파악하기 위해서 사용하는 스크립트입니다. 
 
 스크립트 링크
-
 https://github.com/LowyShin/giip/blob/gh-pages/giipscripts/sh/getSysInfo_Cent7.sh
 https://github.com/LowyShin/giip/blob/gh-pages/giipscripts/sh/getSystemInfoLinux.sh
 
