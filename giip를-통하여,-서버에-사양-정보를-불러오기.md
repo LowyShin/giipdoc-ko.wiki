@@ -7,3 +7,5 @@ giip에 등록되어진 서버에 대한 서버 정보들을 불러옵니다. �
 - mem
 - cpunum
 - CPU Usage
+
+* ![topmenu](https://github.com/LowyShin/giip-ko/blob/gh-pages/images/메뉴바.png)
