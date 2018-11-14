@@ -119,8 +119,9 @@ https://ropsten.etherscan.io/token/0xa64a848e9539f7cd61a281ebbab042dc43a4bb5c#ba
 충분한 개발 및 검증을 완료한 뒤에 Mainnet으로 이전하면서 DEX(Decentralized Exchanger)에서 거래가 가능하도록 할 예정입니다. 
 Giip의 모든 서비스는 GIIP 토큰을 구매하여 사용할 수 있고, 스크립터들은 GIIP토큰으로 수익을 현금화 할 수 있습니다. 
 
-1 gas = 0.0005 GIIP
-1 ETH = 1000 GIIP
+* 1 gas = 0.0005 GIIP
+
+* 1 ETH = 1000 GIIP
 
 토큰 구매 및 협력, 토큰 개발(ERC20, ERC721 등) 관련
 
