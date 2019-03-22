@@ -7,8 +7,8 @@ GIIP Token : https://ropsten.etherscan.io/token/0xa64a848e9539f7cd61a281ebbab042
 Other Languages
 
 * [English](https://github.com/LowyShin/giip/wiki)
-* [日本語](https://github.com/LowyShin/giip-ja/wiki)
-* [한국어](https://github.com/LowyShin/giip-ko/wiki)
+* [日本語](https://github.com/LowyShin/giipdoc-ja/wiki)
+* [한국어](https://github.com/LowyShin/giipdoc-ko/wiki)
 
 
 * [Contact Us](https://github.com/LowyShin/giip/wiki/Contact-Us)
