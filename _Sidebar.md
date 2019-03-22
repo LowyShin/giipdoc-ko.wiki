@@ -1,4 +1,4 @@
-Service Page : http://giip.littleworld.net
+Service Page : http://giipweb.littleworld.net
 
 * [[Home]]
 * [[giip개요]]
