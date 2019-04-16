@@ -2,7 +2,9 @@ Go to giip service Page : http://giip.littleworld.net
 
 Sample automation scripts : https://github.com/LowyShin/giip/tree/gh-pages/giipscripts
 
-GIIP Token : https://ropsten.etherscan.io/token/0xa64a848e9539f7cd61a281ebbab042dc43a4bb5c#balances
+GIIP Token : https://etherscan.io/token/0x33be026eff080859eb9dfff6029232b094732c52
+
+If you want to get GIIP, contact us any time! 
 
 Other Languages
 
