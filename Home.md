@@ -122,6 +122,8 @@ Giip의 모든 서비스는 GIIP 토큰을 구매하여 사용할 수 있고, �
 * 1 gas = 0.0005 GIIP
 * GIIP 판매 : https://tokenjar.io/GIIP
 * GIIP 입수 : giip 마켓플레이스에 스크립트를 등록하면 유저가 사용한 만큼 gas를 얻을 수 있습니다. (http://giip03.littleworld.net/view/SMAHTML/MPScriptList.asp)
+* TokenJar(DEX) 사용 매뉴얼
+  * https://docs.google.com/presentation/d/1o8GxGpDXQmcNDnPXrPUAg1F9s85owBEKPZC8PaMizSo/edit?usp=sharing
 
 토큰 구매 및 협력, 토큰 개발(ERC20, ERC721 등) 관련
 
