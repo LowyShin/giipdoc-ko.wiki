@@ -14,6 +14,7 @@ giip는 어떠한 데이터라도 수치화를 시키면 쉽게 그래프를 만
 
 4. 클릭이 되었다면 On Graph 라는 항목에 클릭한 Attribute가 보입니다. 이렇게 하면 준비 완료 입니다.
   ![KVSData-on Graph](https://github.com/LowyShin/giipdoc-ko/blob/gh-pages/images/ss/giip-ss-kvsdata03.png)
+  * 버전에 따라 표시되는 내용이 다를 수 있습니다.
 
 5. 대시보드에 가서 5분이상 기다립니다.
   그래프는 클릭한 시점부터 5분 마다 그려지기 때문에 클릭하자마자 나타나지는 않습니다.
