@@ -22,7 +22,7 @@ var lwattrib = "<attribute of KVS>";
 
 4. 브라우저에서 기동
   morris_donut.html 을 더블클릭하여 기동
-
+  ![giip-custom UI-morris donut](https://github.com/LowyShin/giipdoc-ko/blob/gh-pages/images/ss/giip-ss-customui-morrisdonut.png)
 
 * json을 활용한 테이블 뷰어 또는 그래프 뷰어는 모두 사용 가능하며, 
   그에 따른 API를 다양하게 호출하여 자신만의 대시보드를 만들 수 있습니다. 
