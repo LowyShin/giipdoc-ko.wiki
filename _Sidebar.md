@@ -21,6 +21,7 @@ Service Page : http://giipweb.littleworld.net
 * [[KVS Viewer]]
 * [[KVS]] 
 * [[API]]
+* [[Custom Dashboard]]
 * [CQE(Command Queue Engine)](CQE)
 * [MQE(Message Queue Engine)](MQE)
 * [[경쟁서비스]]
