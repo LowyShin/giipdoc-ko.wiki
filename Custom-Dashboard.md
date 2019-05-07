@@ -6,6 +6,7 @@ giip 는 HTML, ajax, jquery만으로 자신만의 대시보드를 만들 수 있
 
 1. giipUI 샘플 다운로드
   * `git clone https://github.com/LowyShin/giip.git`
+    * https://github.com/LowyShin/giip/tree/gh-pages/CustomUI
   * CustomUI 위치 : /giip/tree/gh-pages/CustomUI
 
 2. CustomUI 디렉토리에서 morris_donut.html 파일을 HTML에디터로 열기
