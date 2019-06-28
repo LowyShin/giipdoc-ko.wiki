@@ -16,7 +16,7 @@ giip를 활용한 스크립트등을 공유하고 지식을 공유하기 위한 
 
 [giiptokeneconomy]: https://github.com/LowyShin/giip/blob/gh-pages/images/PP/GIIP%20Token%20economy.png "giiptokeneconomy"
 
-고객들은 보다 적은 예산으로 많은 일을 하려 하고, 작업자들은 일한 만큼의 정당한 댓가를 원합니다. 
+고객들은 보다 적은 예산으로 많은 일을 시키려 하고, 작업자들은 일한 만큼의 정당한 댓가를 원합니다. 
 이러한 줄다리기에서 만족할 수 없는 한 쪽에서 법적 트러블도 발생하거나 합니다. 
 그렇다면 이러한 갭을 어떻게 메꾸어야 할까요?
 
