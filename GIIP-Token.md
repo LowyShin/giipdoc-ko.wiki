@@ -22,3 +22,27 @@ GIIP Token은 바로 여기서 시작했습니다.
 
 위에 해당하시는 분들은 모두 연락을 주세요. 
 
+## GIIP Token
+
+GIIP Token은 TokenJar이라는 DEX(Decentralized Exchanger)에서 거래되고 있습니다.
+거래소가 토큰을 가지지 않기 때문에 거래소가 망해도 여러분의 지갑이 털리지 않습니다.
+
+* https://tokenjar.io/GIIP
+
+TokenJar 서비스를 이용하기에는 보안을 위해 다소 복잡한 절차가 필요합니다.
+아래 내용을 따라하시고 궁금한 점은 Issue 에 남겨주세요.
+
+* https://www.slideshare.net/LowyShin/giipentokenjario-giip-token-trade-manual-20190416-141149519
+
+GIIP Token의 보유량은 아래에서 확인하실 수 있습니다.
+모든 처리를 투명하게 보실 수 있어 어뷰징을 하지 않음을 보실 수 있습니다.
+
+* https://etherscan.io/token/0x33be026eff080859eb9dfff6029232b094732c52
+
+### GIIP의 사용처
+
+* 엔지니어의 작업 비용
+* 마케팅 및 교육, 세미나 등을 위한 지출
+* 시스템 유지 비용
+* GIIP발전을 위해 공헌 또는 투자를 하신 분들
+
