@@ -46,3 +46,7 @@ GIIP Token의 보유량은 아래에서 확인하실 수 있습니다.
 * 시스템 유지 비용
 * GIIP발전을 위해 공헌 또는 투자를 하신 분들
 
+모든 문의 사항은 아래 공식 연락처를 통하여 연락을 주시면 감사하겠습니다. 
+
+https://github.com/LowyShin/giip/wiki/Contact-Us
+
