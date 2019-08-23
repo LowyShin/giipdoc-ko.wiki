@@ -11,28 +11,30 @@ Service Page : http://giipweb.littleworld.net
     * [[giip에 서버 등록]]
     * [[giip Agent설치]]
     * [[Secret Key 변경]]
+* 특징
+    * [[KVS]] 
+    * [[API]]
+    * [[Custom Dashboard]]
+    * [CQE(Command Queue Engine)](CQE)
+    * [MQE(Message Queue Engine)](MQE)
 * [[세부 메뉴]]
-* [[Domain 관리]]
-* [[User 관리]]
-* [[Automation 기능]]
-* [[Trigger 관리]]
-* [[Script 설치]]
-* [[Group CQE]]
-* [[KVS Viewer]]
-* [[KVS]] 
-* [[API]]
-* [[Custom Dashboard]]
-* [CQE(Command Queue Engine)](CQE)
-* [MQE(Message Queue Engine)](MQE)
-* [[경쟁서비스]]
-* [[인프라 운영팁]]
-* [[부가서비스]]
-* [[클라우드 가격표]]
-* [[파트너모집]]
-* [[FAQ]]
-* [네이버 giip 카페](http://cafe.naver.com/giip)
+    * [[Domain 관리]]
+    * [[User 관리]]
+    * [[Automation 기능]]
+    * [[Trigger 관리]]
+    * [[Script 설치]]
+    * [[Group CQE]]
+    * [[KVS Viewer]]
+* 기타
+    * [[GIIP Token]]
+    * [[경쟁서비스]]
+    * [[인프라 운영팁]]
+    * [[부가서비스]]
+    * [[클라우드 가격표]]
+    * [[파트너모집]]
+    * [[FAQ]]
+    * [네이버 giip 카페](http://cafe.naver.com/giip)
 * [[Other Languages]]
-
 
 * [문의](https://github.com/LowyShin/giip/wiki/Contact-Us)
 * [버전기록](https://github.com/LowyShin/giip/wiki/Version-History)
