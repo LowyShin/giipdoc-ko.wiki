@@ -34,7 +34,14 @@ Service Page : http://giipweb.littleworld.net
     * [[파트너모집]]
     * [[FAQ]]
     * [네이버 giip 카페](http://cafe.naver.com/giip)
-* [[Other Languages]]
 
+## giip Agent
+
+* [giipAgentLinux](https://github.com/LowyShin/giipAgentLinux)
+* [giipAgentWindows](https://github.com/LowyShin/giipAgentWin)
+
+## Others
+
+* [[Other Languages]]
 * [문의](https://github.com/LowyShin/giip/wiki/Contact-Us)
 * [버전기록](https://github.com/LowyShin/giip/wiki/Version-History)
