@@ -73,7 +73,7 @@ Morris.js, jqplot등의 JSON데이터를 기반으로 한 그래프 툴과의 �
 
 ## Opensource
 MSA구조로 만들어져 있기 때문에 Openstack이나 kubernetes나 Node.js, Bootstrap, ELK(Elastic Logstash Kibana), EFK(Elastic Fluentbit, Kibana)등의 다양한 오픈소스와 연계가 가능하여, 오픈소스를 이용하고 있는 경우 giip의 중복된 기능을 뺴고 사용하는 것도 가능합니다. 
-역으로 giip를 메인으로 하지 않고, 오픈소스를 기반으로 giip의 일부 콤포넌트만 추철하여 사용하는 것도 가능합니다. 
+역으로 giip를 메인으로 하지 않고, 오픈소스를 기반으로 giip의 일부 콤포넌트만 추출하여 사용하는 것도 가능합니다. 
 
 https://www.slideshare.net/LowyShin/giip-engine-open-source-revolution
 
