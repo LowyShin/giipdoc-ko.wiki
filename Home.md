@@ -12,7 +12,7 @@ giip를 활용한 스크립트등을 공유하고 지식을 공유하기 위한 
 
 
 
-## giip는 어떤 RPA툴을 사용하더라도 통합 관리를 해줄 수 있는 오케스트레이션 엔진입니다.
+## 어떤 RPA툴도 통합 관리를 해줄 수 있는 오케스트레이션 엔진입니다.
 
 ![giip dashboard](https://github.com/LowyShin/giip/blob/gh-pages/images/v2/giip-ss-dash20200625-01.png)
 
