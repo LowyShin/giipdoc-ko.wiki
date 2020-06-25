@@ -10,38 +10,11 @@ giip를 활용한 스크립트등을 공유하고 지식을 공유하기 위한 
 
 일본어 Wiki : https://github.com/LowyShin/giipdoc-ja/wiki
 
-# GIIP 에코시스템
 
-![giip Token Economy][giiptokeneconomy]
 
-[giiptokeneconomy]: https://github.com/LowyShin/giip/blob/gh-pages/images/PP/GIIP%20Token%20economy.png "giiptokeneconomy"
+## giip는 어떤 RPA툴을 사용하더라도 통합 관리를 해줄 수 있는 오케스트레이션 엔진입니다.
 
-고객들은 보다 적은 예산으로 많은 일을 시키려 하고, 작업자들은 일한 만큼의 정당한 댓가를 원합니다. 
-이러한 줄다리기에서 만족할 수 없는 한 쪽에서 법적 트러블도 발생하거나 합니다. 
-그렇다면 이러한 갭을 어떻게 메꾸어야 할까요?
-
-GIIP토큰은 이러한 부분을 생각하여 양쪽에게 만족을 드리고 있습니다. 
-
-고객들은 자신의 예산에 맞다고 판단되는 업무를 지시합니다. 
-GIIP는 고객의 지시가 예산에 맞다고 판단되면 업무를 수주 합니다. 
-작업자들은 고객의 작업을 해줍니다. 
-그리고 보수로 GIIP토큰을 받습니다. 
-
-GIIP토큰은 위의 거래소에서 판매가 가능하고, 
-giip는 매출의 일부를 GIIP토큰 매입에 사용합니다. 
-
-작업자는 돈이 급한 경우 보다 저렴하게 GIIP토큰을 팔아 현금화 할 수 있고, 
-여유가 있다면 giip의 성장에 맞추어 판매를 하게 되면 보다 많은 수익을 올릴 수 있습니다. 
-
-이 에코시스템은 어떠한 IT 아웃소싱에서도 사용이 가능합니다. 
-이렇게 하면 고객의 예산에 조금 어긋나거나 작업자의 희망 보수가 약간 다르다 하더라도 
-서로의 절충이 가능하며, 원하는 금액에서 이득을 볼 수 있습니다. 
-
-만약 작업이 필요하거나 작업자가 되고 싶다면 문의하기에 연락 주세요!
-
-[문의하기](https://github.com/LowyShin/giip/wiki/Contact-Us)
-
-## giip 엔진은?
+![giip dashboard](https://github.com/LowyShin/giip/blob/gh-pages/images/v2/giip-ss-dash20200625-01.png)
 
 세상의 모든 디바이스(서버, PC및 모바일 디바이스, IoT디바이스 등)의 완전 자동 운영을 하려면 어떠한 설계가 필요할까요?
 
@@ -53,7 +26,14 @@ SFI(SONY Finance International)의 금융 시스템 운영과 Nexon의 대규모
 
 바로 giip 엔진입니다.
 
-10년 이상을 계속 만들고 업데이트 해온 엔진에는 다음과 같은 철학이 있습니다.
+어떤 툴을 사용해서 자동화 작업을 만들었더라도 giip에 연결을 하면 자동화 로봇으로 인해 당신의 일을 얼마나 줄여주었는지를 볼 수 있습니다. 
+
+![reduced workload](https://github.com/LowyShin/giip/blob/gh-pages/images/v2/giip-ss-reducedworkload.png)
+
+이미 한 달간 5명분의 업무를 giip가 해내고 있네요!
+
+
+이렇게 10년 이상을 계속 만들고 업데이트 해온 엔진에는 다음과 같은 철학이 있습니다.
 
 ## KVS(Key Value Store）
 모든 시스템의 데이터를 수집하기 위해서 비정형 데이터 타입의 JSON을 데이터베이스처럼 사용하기 위해서 KVS의 개념을 도입하였습니다.
@@ -139,6 +119,37 @@ giip를 같이 만들어갈 개인 또는 기업을 모집하고 있습니다!
 문의, 협력, 광고 등 모든 연락은 아래로 주시기 바랍니다.
 
 giip로 연락을 주세요! 
+
+[문의하기](https://github.com/LowyShin/giip/wiki/Contact-Us)
+
+# GIIP 에코시스템
+
+![giip Token Economy][giiptokeneconomy]
+
+[giiptokeneconomy]: https://github.com/LowyShin/giip/blob/gh-pages/images/PP/GIIP%20Token%20economy.png "giiptokeneconomy"
+
+고객들은 보다 적은 예산으로 많은 일을 시키려 하고, 작업자들은 일한 만큼의 정당한 댓가를 원합니다. 
+이러한 줄다리기에서 만족할 수 없는 한 쪽에서 법적 트러블도 발생하거나 합니다. 
+그렇다면 이러한 갭을 어떻게 메꾸어야 할까요?
+
+GIIP토큰은 이러한 부분을 생각하여 양쪽에게 만족을 드리고 있습니다. 
+
+고객들은 자신의 예산에 맞다고 판단되는 업무를 지시합니다. 
+GIIP는 고객의 지시가 예산에 맞다고 판단되면 업무를 수주 합니다. 
+작업자들은 고객의 작업을 해줍니다. 
+그리고 보수로 GIIP토큰을 받습니다. 
+
+GIIP토큰은 위의 거래소에서 판매가 가능하고, 
+giip는 매출의 일부를 GIIP토큰 매입에 사용합니다. 
+
+작업자는 돈이 급한 경우 보다 저렴하게 GIIP토큰을 팔아 현금화 할 수 있고, 
+여유가 있다면 giip의 성장에 맞추어 판매를 하게 되면 보다 많은 수익을 올릴 수 있습니다. 
+
+이 에코시스템은 어떠한 IT 아웃소싱에서도 사용이 가능합니다. 
+이렇게 하면 고객의 예산에 조금 어긋나거나 작업자의 희망 보수가 약간 다르다 하더라도 
+서로의 절충이 가능하며, 원하는 금액에서 이득을 볼 수 있습니다. 
+
+만약 작업이 필요하거나 작업자가 되고 싶다면 문의하기에 연락 주세요!
 
 [문의하기](https://github.com/LowyShin/giip/wiki/Contact-Us)
 
