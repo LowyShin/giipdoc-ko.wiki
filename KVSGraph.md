@@ -27,7 +27,7 @@ giip는 어떠한 데이터라도 수치화를 시키면 쉽게 그래프를 만
   ![Dashboard-Graph](https://github.com/LowyShin/giipdoc-ko/blob/gh-pages/images/ss/giip-ss-dashboard02.png)
 
 
-### 그래프가 그려지지 않을 때
+### 그래프가 그려지지 않을 때(On-premise edition)
 
 * graph에 필요한 데이터는 /OE/에 있는 giipQue.wsf파일을 주기적으로 실행시켜 생성합니다. 때문에 설정 후 5분후 부터 스케쥴러에 의해 giipQue.wsf파일이 실행되어 그래프를 그리는데 필요한 데이터가 생성되므로 그 이후부터 그려집니다. 
 * 만약 5분이 지났는데도 그래프가 그려지지 않았다면 giip 서버에서 giipQue.wsf가 스케쥴러에 등록 되어있는지 확인해 주시기 바랍니다.
