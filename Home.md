@@ -161,10 +161,8 @@ giip내에서는 gas로 환전후 marketplace 에서 사용 가능합니다.
 Giip의 모든 서비스는 GIIP 토큰을 구매하여 사용할 수 있고, 스크립터들은 GIIP토큰으로 수익을 현금화 할 수 있습니다. 
 
 * 1 gas = 0.0005 GIIP
-* GIIP 판매 : https://tokenjar.io/GIIP
-* GIIP 입수 : giip 마켓플레이스에 스크립트를 등록하면 유저가 사용한 만큼 gas를 얻을 수 있습니다. (http://giip03.littleworld.net/view/SMAHTML/MPScriptList.asp)
-* TokenJar(DEX) 사용 매뉴얼
-  * https://docs.google.com/presentation/d/1o8GxGpDXQmcNDnPXrPUAg1F9s85owBEKPZC8PaMizSo/edit?usp=sharing
+* GIIP 판매 : [문의하기](https://github.com/LowyShin/giip/wiki/Contact-Us)
+* GIIP 입수 : giip 마켓플레이스에 스크립트를 등록하면 유저가 사용한 만큼 gas를 얻을 수 있습니다.
 
 토큰 구매 및 협력, 토큰 개발(ERC20, ERC721 등) 관련
 
