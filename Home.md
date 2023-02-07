@@ -2,7 +2,7 @@
 
 giip를 활용한 스크립트등을 공유하고 지식을 공유하기 위한 위키를 github에 오픈했습니다.
 
-서비스 사이트 : http://giipweb.littleworld.net
+서비스 사이트 : http://giipasp.azurewebsites.net
 (로그인 하시면 언어를 한국어로 바꾸실 수 있습니다.)
 
 영어 wiki : https://github.com/LowyShin/giip/wiki
