@@ -83,7 +83,6 @@ https://www.slideshare.net/LowyShin/giip-engine-open-source-revolution
 이제는 모든 지식을 가질 필요가 없고 자신의 비즈니스에 도움이 되는 지식만을 가지고, 나머지는 이러한 경험을 가진 사람들에게 저렴하게 요청을 하세요. 글로벌 비즈니스에 가장 적합한 시스템 운영 툴을 제공하겠습니다.
 역으로 말하자면, 지금까지는 시스템 엔지니어가 자신이 일한 시간만을 보수로 받을 수 있었다면, 여기에 그 노우하우를 올리는 순간 무한한 가치를 창출할 수 있습니다!
 
-http://giipweb.littleworld.net/view/SMAHTML/MPScriptList.asp
 
 ## MLE(Machine Learning Engine)
 
