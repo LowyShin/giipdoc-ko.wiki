@@ -2,7 +2,12 @@
 
 ### 개요
 
-KVS(Key Value Store)라는 것을 이용하여 RESTful API를 경유하여 어떠한 데이터도 저장이 가능합니다. 
+KVS(Key Value Store)는 표준으로 자리잡은 용어로 비정형 데이터 저장용으로 많이 사용되는 저장 공간을 뜻합니다. 
+
+![KVS screenshot](https://github.com/LowyShin/giip/raw/gh-pages/images/v2/giip-ss-20200325-kvs.png)
+
+giip의 KVS는 RDBMS와 연동하여 비정형 데이터를 연결 관리할 수 있는 스토어를 제공합니다.
+RESTful API를 경유하여 어떠한 비정형 데이터도 저장이 가능합니다. 
 시스템 정보에서 앱개발시의 로그 정보까지 모두 쉽게 저장하세요.
 
 * [KVS put API Spec](KVS 입력 API)
