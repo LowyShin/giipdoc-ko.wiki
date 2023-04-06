@@ -1,3 +1,5 @@
+[⇒[en]](https://github.com/LowyShin/giip/wiki/KVS)
+
 ### 개요
 
 KVS(Key Value Store)라는 것을 이용하여 RESTful API를 경유하여 어떠한 데이터도 저장이 가능합니다. 
