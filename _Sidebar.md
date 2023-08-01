@@ -6,7 +6,6 @@ Service Page : http://giipweb.littleworld.net
     * [[giip 기능]]
 * 시작하기
     * [[빠른 시작]]
-    * [그래프 만들기](KVSGraph)
     * [[메뉴설명]]
     * [[giip에 서버 등록]]
     * [[giip Agent설치]]
