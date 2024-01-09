@@ -26,7 +26,7 @@ giip를 활용한 스크립트등을 공유하고 지식을 공유하기 위한 
 - UiPath를 사용하고 계신가요? UiPath는 아주 편한 RPA툴이지만 작업이 늘어 대수를 늘리려고 하는 순간 막대한 비용이 발생합니다. giipAgent for UiPath 를 사용한다면 giip에서 중앙 관리를 해주기 때문에 UiPath의 Orchestrator라이선스와 상관없이 관리가 됩니다. 애매한 대수일 때 한 번 사용해보시는 것은 어떠신가요?
 
 
-## 어떤 RPA툴도 통합 관리를 해줄 수 있는 오케스트레이션 엔진입니다.
+## 어떤 Workflow나 RPA툴도 통합 관리를 해줄 수 있는 오케스트레이션 엔진입니다.
 
 ![giip dashboard](https://github.com/LowyShin/giip/blob/gh-pages/images/v2/giip-ss-dash20200625-01.png)
 
