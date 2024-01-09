@@ -125,17 +125,17 @@ giip를 사용하면 그만둘 수 없는 매력이 있다고 말하는 유저�
 
 GIIP서비스는 스스로 모든 것을 관리하는 이상 모든 서비스가 무료입니다. 
 
-## Chatting 서포트
+## Chatting 서포트 : $49 USD
 
 만약 로그 데이터를 많이 보관해야 한다거나, 백업, 이중화 등의 설정 지원, 자동화 스크립트 지원이 필요한 경우에 한해서 유료 서비스를 받으실 수 있습니다. 
 소규모의 기업에서는 가볍게 chatting 지원으로 저렴하게 운영이 가능합니다. 
 
-## Reseller 프로그램
+## Reseller 프로그램 : $990 USD
 
 GIIP를 이용하여 스스로 고객을 관리하고 싶다면 Reseller Plan을 선택하시면 GIIP에서 과금을 하고 Revenue Share를 드립니다.
 GIIP는 Reseller의 Logo를 넣고 전용 사이트처럼 사용하실 수 있습니다.
 
-## Enterprise 서포트
+## Enterprise 서포트 : ASK
 
 만약 전담 전문가의 지원을 원하시면 Enterprise 서포트를 받으시기 바랍니다. 
 
