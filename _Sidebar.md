@@ -29,7 +29,6 @@ Service Page : http://giipasp.azurewebsites.net
     * [[경쟁서비스]]
     * [[인프라 운영팁]]
     * [[부가서비스]]
-    * [[클라우드 가격표]]
     * [[파트너모집]]
     * [[FAQ]]
     * [네이버 giip 카페](http://cafe.naver.com/giip)
