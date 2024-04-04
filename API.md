@@ -12,8 +12,22 @@ API를 사용하기 위해서는 Logical Server를 Service Group에 추가를 �
 
 ## [[CQE]] (Command Queue Engine) 관련 API
 
+CQE(Command Queue Engine)관련
+
 - [[api/cqe/force]] : CQE에 올라간 Queue의 강제 실행
-- [[api/cqe/queue/get]]
+- [[api/cqe/queue/get]] : giipAgent가 Queue의 스크립트를 받을 때 사용하는 SP
+- [[api/cqe/queue/add]]
+- [[api/cqe/queue/listbylssn]]
+
+## KVS관련
+
+KVS(Key value store) 핸들링 관련
+
+- [[api/kvs/attrib/get]]
+- [[api/kvs/factor/get]]
+- [[api/kvs/factorgroup/get]]
+- [[api/kvs/flot/get]]
+- [[api/kvs/put]]
 
 ## KVS(Key Value Store) 관련 API
 * [[KVS 입력 API]]
