@@ -12,6 +12,8 @@ API를 사용하기 위해서는 Logical Server를 Service Group에 추가를 �
 
 ## [[CQE]] (Command Queue Engine) 관련 API
 
+- [[api/CQEForce]]
+
 ## KVS(Key Value Store) 관련 API
 * [[KVS 입력 API]]
   * 시스템의 각종 정보를 KVS API를 통해서 입력을 하면 해당 값들의 조건에 따라 추가 액션 또는 알람을 받을 수 있습니다. 
