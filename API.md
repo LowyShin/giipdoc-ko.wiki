@@ -27,11 +27,7 @@ KVS(Key value store) 핸들링 관련
 - [[api/kvs/factor/get]]
 - [[api/kvs/factorgroup/get]]
 - [[api/kvs/flot/get]]
-- [[api/kvs/put]]
-
-## KVS(Key Value Store) 관련 API
-* [[KVS 입력 API]]
-  * 시스템의 각종 정보를 KVS API를 통해서 입력을 하면 해당 값들의 조건에 따라 추가 액션 또는 알람을 받을 수 있습니다. 
+- [[api/kvs/put]] `-- KVS에 값을 넣는 API`
   * 샘플 스크립트 : https://github.com/LowyShin/giip/tree/gh-pages/giipscripts
 * [getKVStoJSON](/LowyShin/giip/wiki/API---JSON-to-HTML-KVS(ko))
   * KVS에 넣은 값을 JSON형태로 받을 수 있습니다. 
