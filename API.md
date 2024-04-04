@@ -29,6 +29,9 @@ KVS(Key value store) 핸들링 관련
 - [[api/kvs/flot/get]]
 - [[api/kvs/put]] `-- KVS에 값을 넣는 API`
   * 샘플 스크립트 : https://github.com/LowyShin/giip/tree/gh-pages/giipscripts
+
+### KVS활용
+
 * [getKVStoJSON](/LowyShin/giip/wiki/API---JSON-to-HTML-KVS(ko))
   * KVS에 넣은 값을 JSON형태로 받을 수 있습니다. 
   * 받은 정보를 바탕으로 HTML또는 Morris Graph등의 JSON을 지원하는 그래프 툴을 이용하여 그래프를 그릴 수도 있습니다.
