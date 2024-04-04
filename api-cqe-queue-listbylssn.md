@@ -21,3 +21,6 @@ lssn에 올라간 모든 Queue를 가져오는 api
   - LSUsage `-- Logical Machine의 용도`
   - msName `-- 스크립트 명`
 
+## Links
+
+- [[API]]
