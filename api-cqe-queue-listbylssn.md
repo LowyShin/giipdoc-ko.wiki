@@ -4,6 +4,8 @@ lssn에 올라간 모든 Queue를 가져오는 api
 
 - uri
   - api/cqe/queue/listbylssn
+- method
+  - GET/POST
 - input
   - sk `-- secret key`
   - lssn `-- lsSn, Logical machine의 SN`
