@@ -36,6 +36,11 @@ KVS(Key value store) 핸들링 관련
   * KVS에 넣은 값을 JSON형태로 받을 수 있습니다. 
   * 받은 정보를 바탕으로 HTML또는 Morris Graph등의 JSON을 지원하는 그래프 툴을 이용하여 그래프를 그릴 수도 있습니다.
 
+## Logical Machine 관련
+
+- [[api/lsvr/list]]
+- [[api/lsvr/sysinfo/update]]
+
 ## JSON to Graph
 * giip KVS API를 활용하면 일반적인 JSON 포맷의 다양한 그래프(morris, jplot, etc)툴을 활용하여 표현할 수 있습니다.
 ![alt text][giip-SS-morrisGraph]
