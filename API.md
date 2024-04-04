@@ -12,7 +12,7 @@ API를 사용하기 위해서는 Logical Server를 Service Group에 추가를 �
 
 ## [[CQE]] (Command Queue Engine) 관련 API
 
-- [[api/CQEForce]]
+- [[api/cqe/CQEForce]]
 
 ## KVS(Key Value Store) 관련 API
 * [[KVS 입력 API]]
