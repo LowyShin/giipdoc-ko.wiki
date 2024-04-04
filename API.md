@@ -40,6 +40,7 @@ KVS(Key value store) 핸들링 관련
 
 - [[api/lsvr/list]]
 - [[api/lsvr/sysinfo/update]]
+- [[api/lsvr/del]]
 
 ## JSON to Graph
 * giip KVS API를 활용하면 일반적인 JSON 포맷의 다양한 그래프(morris, jplot, etc)툴을 활용하여 표현할 수 있습니다.
