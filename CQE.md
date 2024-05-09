@@ -1,4 +1,6 @@
-## CQE(Command Queue Engine)
+# CQE(Command Queue Engine)
+
+## 개요
 
 CQE는 디바이스에서 실행할 Command를 관장하는 Queue Engine입니다. 
 
@@ -7,6 +9,12 @@ CQE는 디바이스에서 실행할 Command를 관장하는 Queue Engine입니�
 CQE를 사용하면 다양한 자동화를 할 수 있습니다. 
 
 CQE는 자동화를 위한 스크립트 또는 명령의 등록 관리와 스케쥴러에 올라간 스크립트(Queue)의 관리의 두 가지로 나뉩니다. 
+
+## 구조
+
+lssn : Device의 일련번호. CQE는 Device위에서 실행이 되기 때문에 실행할 Device의 일련번호가 필요합니다. 
+mssn : 스크립트 및 커맨드를 저장하는 레포지터리에 등록된 스크립트의 일련번호
+mslsn : 스크립트를 Queue에 올리면 생성되는 일련번호로 device에서 실행할 때 사용하는 번호
 
 ## 스크립트 등록
 
