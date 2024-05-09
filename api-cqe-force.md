@@ -1,6 +1,6 @@
 # CQEForce
 
-CQE에 올라간 Queue의 번호를 지정하여 강제 즉시 실행을 요청하는 api
+[[CQE]]에 올라간 Queue의 번호를 지정하여 강제 즉시 실행을 요청하는 api
 
 - uri
   - api/cqe/force
