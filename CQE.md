@@ -1,4 +1,8 @@
-## CQE(Script Queue Engine)
+## CQE(Command Queue Engine)
+
+CQE는 디바이스에서 실행할 Command를 관장하는 Queue Engine입니다. 
+
+각 디바이스에서 실행할 Script 또는 Command를 Script Repository에 등록한 뒤에 이 Command를 Queue에 올리면 자동으로 실행하고자 하는 Device가 가져가서 실행하는 구조 입니다. 
 
 CQE를 사용하면 다양한 자동화를 할 수 있습니다. 
 
@@ -27,3 +31,4 @@ CQE는 자동화를 위한 스크립트 또는 명령의 등록 관리와 스케
 
 * [[getQueueListbyLssn]] : Logical Server에서 가동중인 Queue List 취득
 * [[Enforce Queue]] : Queue 강제 실행
+
