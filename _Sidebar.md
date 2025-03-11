@@ -35,8 +35,9 @@ Service Page : http://giipasp.azurewebsites.net
 
 ## giip Agent
 
-* [giipAgentLinux](https://github.com/LowyShin/giipAgentLinux)
-* [giipAgentWindows](https://github.com/LowyShin/giipAgentWin)
+- [giipAgent for UiPath](https://github.com/LowyShin/giipAgentUIP)
+* [giipAgent for Linux](https://github.com/LowyShin/giipAgentLinux)
+* [giipAgent for Windows](https://github.com/LowyShin/giipAgentWin)
 
 ## Others
 
