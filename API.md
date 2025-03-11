@@ -29,6 +29,7 @@ KVS(Key value store) 핸들링 관련
 - [[api/kvs/flot/get]]
 - [[api/kvs/put]] `-- KVS에 값을 넣는 API`
   * 샘플 스크립트 : https://github.com/LowyShin/giip/tree/gh-pages/giipscripts
+- [[api/kvs/alldash]]
 
 ### KVS활용
 
