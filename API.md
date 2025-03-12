@@ -6,6 +6,46 @@ API를 사용하기 위해서는 Logical Server를 Service Group에 추가를 �
 * [[매뉴얼 - Logical Server에 Service Group 추가]]
 * [[매뉴얼 - Secret Key 추가]]
 
+## New API
+
+giip에서는 새로운 API시스템을 오픈했습니다. 
+
+- baseURL : 
+- method : POST
+- parameter
+  - param name : `text`
+  - param data format : apiname 'secretkey', 'data1', 'data2'....
+
+### Slack App에서 활용하기
+
+Slack App을 추가해서 채팅으로 giip를 사용할 수 있습니다. 
+
+Slack App에 추가할 내용
+
+![スクリーンショット 2025-03-12 201859](https://github.com/user-attachments/assets/0872d7b0-fbf2-4ad3-a4a3-03205fe96332)
+
+- command : `/giipapi`
+- Request URL : `https://giipfaw.azurewebsites.net/api/HttpTrigger1?code=ldSSI-JUVrOPtwfafEkiYSYbvvkd89gmrCgS8myZZLpqAzFuxD3LKw==`
+- Short Description : `giip console api`
+
+### 자신의 UserAppKey 등록
+giip User Portal에서 giip_secret_key를 취득하여 slack메시지에 추가
+```
+ /giipapi AppTokenPut 'giip_secret_key'
+```
+
+### 자신의 UserAppKey 매핑 확인
+
+```
+/giipapi ConfAppTokenGet
+```
+
+### 전체 API List
+```
+/giipapi apilist 'all'
+``` 
+
+
 ## 기본 시스템 정보 취득 API
 * [[getServerList]] : 보유 서버 리스트 출력
 * [[SysInfoUpdate]] : 시스템 상세 정보 업데이트
