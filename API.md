@@ -35,6 +35,8 @@ giip User Portal에서 giip_secret_key를 취득하여 slack메시지에 추가
 ```
 자신의 UserAppKey로 두 개의 SecretKey를 등록하면 마지막에 등록한 SecretKey로 업데이트가 됩니다.
 
+secretkey는 project별로 나뉘어 있기 때문에 project별로 작업을 해야 하기 때문입니다.
+
 ### 자신의 UserAppKey 매핑 확인
 
 ```
