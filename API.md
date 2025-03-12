@@ -31,7 +31,7 @@ Slack App에 추가할 내용
 ### 자신의 UserAppKey 등록
 giip User Portal에서 giip_secret_key를 취득하여 slack메시지에 추가
 ```
- /giipapi AppTokenPut 'giip_secret_key'
+ /giipapi AppTokenPut 'giip_secret_key', 'slack'
 ```
 
 ### 자신의 UserAppKey 매핑 확인
