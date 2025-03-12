@@ -5,10 +5,10 @@ giip를 활용한 스크립트등을 공유하고 지식을 공유하기 위한 
 서비스 사이트 : http://giipasp.azurewebsites.net
 (로그인 하시면 언어를 한국어로 바꾸실 수 있습니다.)
 
-영어 wiki : https://github.com/LowyShin/giip/wiki
+English version of wiki : https://github.com/LowyShin/giip/wiki
 (giip 관련 운영 스크립트 등이 모여 있습니다.)
 
-일본어 Wiki : https://github.com/LowyShin/giipdoc-ja/wiki
+日本語バージョン Wiki : https://github.com/LowyShin/giipdoc-ja/wiki
 
 ## Quick Start
 
