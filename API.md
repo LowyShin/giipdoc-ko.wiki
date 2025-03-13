@@ -24,14 +24,14 @@ Slack App에 추가할 내용
 
 ![スクリーンショット 2025-03-12 201859](https://github.com/user-attachments/assets/0872d7b0-fbf2-4ad3-a4a3-03205fe96332)
 
-- command : `/giipapi`
+- command : `/gic`
 - Request URL : `https://giipfaw.azurewebsites.net/api/HttpTrigger1?code=ldSSI-JUVrOPtwfafEkiYSYbvvkd89gmrCgS8myZZLpqAzFuxD3LKw==`
-- Short Description : `giip console api`
+- Short Description : `giip console command`
 
 ### 자신의 UserAppKey 등록
 giip User Portal에서 giip_secret_key를 취득하여 slack메시지에 추가
 ```
- /giipapi AppTokenPut 'giip_secret_key', 'slack'
+ /gic AppTokenPut 'giip_secret_key', 'slack'
 ```
 자신의 UserAppKey로 두 개의 SecretKey를 등록하면 마지막에 등록한 SecretKey로 업데이트가 됩니다.
 
@@ -40,12 +40,12 @@ secretkey는 project별로 나뉘어 있기 때문에 project별로 작업을 �
 ### 자신의 UserAppKey 매핑 확인
 
 ```
-/giipapi ConfAppTokenGet
+/gic ConfAppTokenGet
 ```
 
 ### 전체 API List
 ```
-/giipapi apilist 'all'
+/gic apilist 'all'
 ``` 
 
 
