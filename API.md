@@ -25,7 +25,10 @@ Slack App에 추가할 내용
 ![スクリーンショット 2025-03-12 201859](https://github.com/user-attachments/assets/0872d7b0-fbf2-4ad3-a4a3-03205fe96332)
 
 - command : `/gic`
-- Request URL : `https://giipfaw.azurewebsites.net/api/HttpTrigger1?code=ldSSI-JUVrOPtwfafEkiYSYbvvkd89gmrCgS8myZZLpqAzFuxD3LKw==`
+- Request URL : 
+  ```
+  https://giipfaw.azurewebsites.net/api/HttpTrigger1?code=ldSSI-JUVrOPtwfafEkiYSYbvvkd89gmrCgS8myZZLpqAzFuxD3LKw==
+  ```
 - Short Description : `giip console command`
 
 ### 자신의 UserAppKey 등록
