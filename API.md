@@ -53,6 +53,11 @@ secretkey는 project별로 나뉘어 있기 때문에 project별로 작업을 �
 /gic cmdlist 'kvs'
 ```
 
+- 기타 도움말
+```
+/gic help
+```
+
 ### 구 버전 : [[giipAPI v1.]]
 
 
