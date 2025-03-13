@@ -6,7 +6,7 @@ API를 사용하기 위해서는 Logical Server를 Service Group에 추가를 �
 * [[매뉴얼 - Logical Server에 Service Group 추가]]
 * [[매뉴얼 - Secret Key 추가]]
 
-## New API
+## giipAPI V2
 
 [20250311] 새로운 API시스템을 오픈했습니다. 
 
