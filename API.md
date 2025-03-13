@@ -28,8 +28,12 @@ Slack App에 추가할 내용
 ### 자신의 UserAppKey 등록
 giip User Portal에서 giip_secret_key를 취득하여 slack메시지에 추가
 ```
- /gic AppTokenPut 'giip_secret_key', 'slack'
+ /gic AppTokenPut 'giip_secret_key', 'using_app', 'zonecode'
 ```
+- giip_secret_key : giip Web Console > 환경 > 서비스 에서 서비스를 등록하면 Secret Key를 발행할 수 있습니다. 
+- using_app : 사용할 app을 구분해서 저장할 수 있습니다. Slack에서 사용한다면 `slack`이라고 표기하면 됩니다.
+- zonecode : Time Zone 시스템에서 사용하는 zone코드를 입력하면 됩니다. jp, kr, utc 등..
+
 자신의 UserAppKey로 두 개의 SecretKey를 등록하면 마지막에 등록한 SecretKey로 업데이트가 됩니다.
 
 secretkey는 project별로 나뉘어 있기 때문에 project별로 작업을 해야 하기 때문입니다.
@@ -40,7 +44,7 @@ secretkey는 project별로 나뉘어 있기 때문에 project별로 작업을 �
 /gic ConfAppTokenGet
 ```
 
-### 전체 API List
+### 전체 Command List
 ```
 /gic cmdlist
 ``` 
