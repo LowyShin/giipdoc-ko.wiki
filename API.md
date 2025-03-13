@@ -8,13 +8,7 @@ API를 사용하기 위해서는 Logical Server를 Service Group에 추가를 �
 
 ## giipAPI V2
 
-[20250311] 새로운 API시스템을 오픈했습니다. 
-
-- baseURL : 
-- method : POST
-- parameter
-  - param name : `text`
-  - param data format : apiname 'secretkey', 'data1', 'data2'....
+[20250311] 새로운 API시스템을 오픈했습니다. 현재는 slack에 최적화 되어 있기 때문에 slack에서 사용해보시거나, slack용 api에 맞추어 Postman같은 곳에서 던지면 동일한 효과를 볼 수 있습니다. 
 
 ### Slack App에서 활용하기
 
