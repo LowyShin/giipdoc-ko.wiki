@@ -45,8 +45,12 @@ secretkey는 project별로 나뉘어 있기 때문에 project별로 작업을 �
 
 ### 전체 API List
 ```
-/gic apilist 'all'
+/gic cmdlist
 ``` 
+- 특정 키워드로 시작하는 커맨드를 찾을 경우
+```
+/gic cmdlist 'kvs'
+```
 
 
 ## 기본 시스템 정보 취득 API
