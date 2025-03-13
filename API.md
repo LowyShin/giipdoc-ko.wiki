@@ -8,7 +8,7 @@ API를 사용하기 위해서는 Logical Server를 Service Group에 추가를 �
 
 ## New API
 
-giip에서는 새로운 API시스템을 오픈했습니다. 
+[20250311] 새로운 API시스템을 오픈했습니다. 
 
 - baseURL : 
 - method : POST
