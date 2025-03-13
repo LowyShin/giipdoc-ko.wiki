@@ -4,6 +4,10 @@
 
 CQE는 디바이스에서 실행할 Command를 관장하는 Queue Engine입니다. 
 
+AWS Lambda 또는 RabbitMQ와 같은 MQTT 방식을 사용하되 제로부터 만들어진 giip 전용 엔진 입니다. 
+
+API로 표준화 되어있기 때문에 자유롭게 워크플로를 만들면 워크플로에 맞추어 자동으로 이기종간 업무 처리를 연속으로 수행할 수 있습니다.
+
 각 디바이스에서 실행할 Script 또는 Command를 Script Repository에 등록한 뒤에 이 Command를 Queue에 올리면 자동으로 실행하고자 하는 Device가 가져가서 실행하는 구조 입니다. 
 
 CQE를 사용하면 다양한 자동화를 할 수 있습니다. 
