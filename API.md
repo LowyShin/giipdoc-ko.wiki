@@ -38,10 +38,18 @@ giip User Portal에서 giip_secret_key를 취득하여 slack메시지에 추가
 
 secretkey는 project별로 나뉘어 있기 때문에 project별로 작업을 해야 하기 때문입니다.
 
-### 자신의 UserAppKey 매핑 확인
+### 유저 권한 추가하기
 
 ```
-/gic ConfAppTokenGet
+/gic giiptokenput @giiptoken
+```
+- giiptoken은 giip웹서비스에 로그인하여 giip의 기능을 사용할 때 필요한 유저의 access token을 이야기 합니다. 
+- giiptoken을 등록하면 유저가 giip web console에서 사용할 수 있는 많은 기능을 사용할 수 있게 됩니다.
+
+### 자신의 Key 및 정보 확인
+
+```
+/gic myinfo
 ```
 
 ### 전체 Command List
