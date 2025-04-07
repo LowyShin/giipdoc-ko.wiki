@@ -8,8 +8,8 @@
 
 See more : https://github.com/LowyShin/giip/wiki
 
-* Token exchanges : https://tokenjar.io/GIIP
-* Token exchanges manual : https://www.slideshare.net/LowyShin/giipentokenjario-giip-token-trade-manual-20190416-141149519
+* Token exchanges : https://app.uniswap.org/explore/tokens/polygon/0x22eebd0672990fc7b54b306a0bbb541bef5723ae
+  - Exchange Manual(https://docs.google.com/presentation/d/1-SXslxSBGEwgPQSL-wk3YzEAUtgWs1atwmyCJbTzrHY/edit?slide=id.g2e80187b9a7_0_5#slide=id.g2e80187b9a7_0_5)
 * GIIP Token Etherscan : https://etherscan.io/token/0x33be026eff080859eb9dfff6029232b094732c52
 
 If you want get GIIP, contact us any time!
