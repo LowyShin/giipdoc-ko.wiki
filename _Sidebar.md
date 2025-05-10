@@ -17,13 +17,32 @@ Service Page : http://giipasp.azurewebsites.net
     * [CQE(Command Queue Engine)](CQE)
     * [MQE(Message Queue Engine)](MQE)
 * [[세부 메뉴]]
-    * [[Domain 관리]]
-    * [[User 관리]]
-    * [[Automation 기능]]
-    * [[Trigger 관리]]
-    * [[Script 설치]]
-    * [[Group CQE]]
-    * [[KVS Viewer]]
+    * **Dashboard**  
+[[Analytics Dashboard]]
+    
+    * **Custom Menu**  
+[[Costom Menu List]]
+    * **Infrastructure**  
+[[Logical Servers]]
+    * **KVS**  
+[[All Factors]]
+    * **Automation**  
+[[Script Repository]]  
+[[Queued Script]]  
+[[Add Script]]  
+[[Bought Script]]
+    * **Market Place**  
+[[Script Market]]
+    * **Environment**   
+[[Projects]]  
+[[Services]]  
+[[Users]]  
+[[Infra. Provider]]
+    * **Block Chain**  
+[[Contract List]]  
+[[Contract Create]]  
+[[NFT(ERC721)Add]]  
+[[Token(ERC20)generate]]
 * 기타
     * [[GIIP Token]]
     * [[경쟁서비스]]
