@@ -1,6 +1,6 @@
 ## Infrastructure Logical Servers
 
-Logical Server들의 구조를 볼 수 있는 위치 입니다. 
+### 등록된 자신의 컴퓨터의 구조를 관리하고 볼 수 있는 위치 입니다. 
 
 ![image](https://github.com/user-attachments/assets/6e6269aa-274b-45bb-9528-1c33bddfa48b)
 
@@ -18,7 +18,7 @@ Add Logical Server을　선택
 
 이렇게 자신의 컴퓨터의 정보가 들어갔으면 완료!
 
-### 등록된 자신의 컴퓨터의 구조를 관리 할 수 있습니다.
+
 
 
 
