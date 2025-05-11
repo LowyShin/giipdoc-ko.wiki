@@ -1,5 +1,5 @@
 ## Analytics Dashboard
-Anayltics Dashboard 페이지는 시스템 내에서 연결된 다른 컴퓨터들의 실시간 모니터링을 해주는 페이지 입니다.
+Anayltics Dashboard 페이지는 시스템 내에서 연결된 다른 컴퓨터들의 실시간 모니터링을 해주는 페이지 입니다. (30초마다 갱신)
 
 ![image](https://github.com/user-attachments/assets/db32ede8-fe4c-408a-92b5-46ec0f7cd0c0)
 
