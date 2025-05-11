@@ -4,7 +4,7 @@
 
 ![スクリーンショット 2025-05-11 151156](https://github.com/user-attachments/assets/6db0076f-dfb3-4048-a3c2-3c91ea82c7b5)
 
-### 스크립트 추가하기
+## 스크립트 추가하기
 
 Add Script를 클릭합니다.
 
