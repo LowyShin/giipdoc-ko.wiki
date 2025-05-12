@@ -21,7 +21,7 @@ Service Page : http://giipasp.azurewebsites.net
 [[Analytics Dashboard]]
     
     * **Custom Menu**  
-[[Costom Menu List]]
+[[Custom Menu List]]
     * **Infrastructure**  
 [[Logical Servers]]
     * **KVS**  
